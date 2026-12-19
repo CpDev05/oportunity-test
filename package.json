@@ -1,0 +1,21 @@
+{
+  "name": "orderhub",
+  "version": "1.0.0",
+  "description": "API de órdenes con idempotencia y catálogo externo — prueba técnica",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/",
+    "mongo:up": "docker compose up -d mongo",
+    "mongo:down": "docker compose down"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^6.22.0"
+  }
+}
