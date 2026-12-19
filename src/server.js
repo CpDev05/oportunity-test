@@ -3,7 +3,7 @@ import { createCatalogClient } from "./catalogClient.js";
 import { createApp } from "./app.js";
 
 const config = {
-  mongoUrl: process.env.MONGO_URL || "mongodb://127.0.0.1:27017",
+  mongoUrl: process.env.MONGO_URL || "mongodb://127.0.0.1:27018",
   dbName: process.env.DB_NAME || "orderhub",
   port: Number(process.env.PORT || 3000),
   catalogBaseUrl: process.env.CATALOG_BASE_URL || "https://dummyjson.com",

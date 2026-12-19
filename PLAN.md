@@ -25,7 +25,7 @@ API HTTP en Node 18+ (ES modules) con Express y el driver oficial de MongoDB.
 
 ## Base de datos con Docker
 
-No hay MongoDB local. Se incluye `docker-compose.yml` con el servicio `mongo` (imagen oficial `mongo:7`, puerto `27017`, volumen y healthcheck). Los tests usan una base separada (`orderhub_test`) contra ese contenedor y la limpian antes/después.
+No hay MongoDB local. Se incluye `docker-compose.yml` con el servicio `mongo` (imagen oficial `mongo:7`, puerto `27018` en el host para no chocar con un MongoDB existente en `27017`, volumen y healthcheck). Los tests usan una base separada (`orderhub_test`) contra ese contenedor y la limpian antes/después.
 
 ## Dudas y supuestos
 
